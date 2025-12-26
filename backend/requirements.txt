@@ -1,0 +1,20 @@
+# FastAPI and server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Core dependencies (install first to get pre-built wheels)
+numpy>=1.24.0,<2.0.0
+
+# NLP and AI (spaCy removed - using NLTK only for Windows compatibility)
+nltk==3.8.1
+sentence-transformers==2.2.2
+PyPDF2==3.0.1
+python-docx==1.1.0
+
+# Utilities
+pydantic>=2.5.0,<3.0.0
+python-dotenv==1.0.0
+
+# CORS is handled by FastAPI's CORSMiddleware (no extra package needed)
+
